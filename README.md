@@ -32,6 +32,7 @@ A premissa, herdada da filosofia de **Zilda Arns**: *não tem como estudar (ou s
 
 - [Manifest (visão geral)](./manifest/README.md)
 - [Abstract](./manifest/ABSTRACT.md) — manifesto fundador (PT)
+- [Evidências e Alinhamento Institucional](./evidencias/README.md) — referências externas e alinhamento de Estado (EV-001 G20 Miami 2026)
 
 Visão completa e relações: [GovOS](https://github.com/LucasArgate/uhp/tree/main/docs/govos) · [UWP (visão)](https://github.com/LucasArgate/uhp/blob/main/docs/govos/uwp.md).
 
